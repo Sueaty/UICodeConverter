@@ -13,5 +13,6 @@ struct UICodeConverterApp: App {
         WindowGroup {
             ContentView()
         }
+        .defaultSize(width: 1000, height: 680)
     }
 }
